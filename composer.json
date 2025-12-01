@@ -1,0 +1,8 @@
+{
+    "name": "dbohn/pdftest",
+    "version": "1.0.0",
+    "require": {
+        "php": "^8.4",
+        "dompdf/dompdf": "3.1.1"
+    }
+}
